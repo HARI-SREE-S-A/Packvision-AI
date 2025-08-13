@@ -1,0 +1,104 @@
+Create a modern, professional admin dashboard UI for "PackIntel" - an AI-driven enterprise application packaging and deployment management system. Design a comprehensive web interface with the following specifications:
+
+**MAIN DASHBOARD LAYOUT:**
+- Dark theme with blue/teal accent colors (tech-focused palette)
+- Responsive design with sidebar navigation and main content area
+- Header with logo, user profile, notifications, and global search
+- Collapsible left sidebar with organized menu sections
+
+**CORE DASHBOARD SECTIONS:**
+
+1. **Overview Dashboard (Home)**
+   - Real-time metrics cards: Active VMs (1M), Applications Packaged Today, Success Rate %, Cost Savings This Month
+   - Live deployment status with progress bars and ETA
+   - AI automation health indicators (Azure OpenAI, GitHub Copilot, Intune status)
+   - Recent activities feed with timestamps
+   - Quick action buttons: "New Package Request", "View Analytics", "AI Assistant"
+
+2. **Application Management**
+   - Sortable table of all applications with columns: Name, Version, Status, Deployment Progress, AI Confidence Score
+   - Filter options: Status (Pending, In Progress, Completed, Failed), Date Range, VM Count
+   - Bulk action controls
+   - "Smart Package" button with AI wand icon
+   - Integration status indicators for SCCM/Intune
+
+3. **AI Automation Control Center**
+   - Azure OpenAI configuration panel with usage metrics
+   - GitHub Copilot integration status and code generation statistics
+   - AI model performance graphs (accuracy, processing time, cost per operation)
+   - Automated workflow designer with drag-drop interface
+   - AI decision logs and confidence scores
+   - Toggle switches for AI features: Auto-packaging, Smart testing, Predictive scheduling
+
+4. **Infrastructure Monitor**
+   - Interactive VM infrastructure map/grid showing 1M VMs across UK regions
+   - Real-time resource utilization charts
+   - Cost breakdown by region: UK South vs UK West pricing
+   - Deployment pipeline visualization with stages
+   - Alert management system
+
+5. **Analytics & Reporting**
+   - Cost savings dashboard: Traditional vs AI-driven comparison ($45.87 vs $19.15 per VM)
+   - ROI tracking with 1.4-month payback visualization
+   - Performance trends: 60% cycle time improvement, 75% error reduction
+   - Interactive charts for throughput (15→20 apps/day), lead time (14→6 days)
+   - Exportable reports in PDF/Excel formats
+
+6. **User Management & Security**
+   - Role-based access control interface
+   - Engineer assignments (20 AI-augmented vs 60 traditional)
+   - Audit trail viewer with search and filtering
+   - Compliance status indicators (SOC 2, GDPR)
+   - API key management for integrations
+
+7. **Settings & Configuration**
+   - Integration setup: Azure OpenAI keys, GitHub Copilot, Microsoft Graph API
+   - Notification preferences and alert thresholds
+   - Backup and disaster recovery settings
+   - System health monitoring
+   - License management dashboard
+
+**INTEGRATED AI CHATBOT WITH MCP:**
+- Floating chat widget in bottom-right corner with pulsing AI icon
+- Expandable chat interface (300px width when open)
+- Natural language processing for queries about:
+  - Packaging status: "What's the status of Adobe Reader deployment?"
+  - Cost analysis: "Show me savings from AI automation this quarter"
+  - Performance metrics: "How many applications were packaged today?"
+  - Troubleshooting: "Why did the SharePoint package fail?"
+  - Predictions: "When will the Office 365 rollout complete?"
+
+**MCP (Model Context Protocol) Integration Features:**
+- Context-aware responses using real dashboard data
+- Multi-modal support: text, charts, and actionable buttons in chat
+- Integration with live system APIs for real-time data
+- Conversation history with persistent context
+- Smart suggestions based on current dashboard view
+- Ability to execute actions: "Deploy package X to test environment"
+- Advanced analytics queries: "Compare this month's performance to last month"
+
+**VISUAL DESIGN ELEMENTS:**
+- Modern card-based layouts with subtle shadows
+- Interactive data visualizations using charts/graphs
+- Progress indicators with percentage completion
+- Status badges with color coding (green=success, orange=in-progress, red=error)
+- Hover effects and smooth transitions
+- Loading states with skeleton screens
+- Success/error toast notifications
+- Modal dialogs for detailed views and confirmations
+
+**RESPONSIVE FEATURES:**
+- Mobile-optimized sidebar that collapses to hamburger menu
+- Touch-friendly controls for tablet use
+- Adaptive grid layouts for different screen sizes
+- Prioritized content display on smaller screens
+
+**ACCESSIBILITY & UX:**
+- High contrast ratios for readability
+- Keyboard navigation support
+- Screen reader compatibility
+- Consistent iconography throughout
+- Contextual help tooltips
+- Breadcrumb navigation for deep pages
+
+Generate a pixel-perfect, production-ready admin dashboard interface that reflects enterprise-grade quality and showcases the advanced AI capabilities of the PackIntel application packaging solution.
